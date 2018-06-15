@@ -1,29 +1,32 @@
 Welcome to the jammming wiki!
-Jammming
-To stay on track, submit by JUN 5
-About 1 minute
-Introduction
+
+**Jammming**
+To stay on track, submit by JUN 5, 2018
+
+**Introduction**
 In this project, you will build a React web application called Jammming. You will use your knowledge of React components, state, and requests with the Spotify API to build a website that allows users to search the Spotify library, create a custom playlist, then save it to their Spotify account.
 
 In the linked project, we provide step-by-step instructions for completing the application on your computer. If you are looking for a challenge, try building the project using only the resources and instructions below.
 
-Challenge
+**Challenge**
 The video, instructions, and resources below provide enough context for you to complete the Jammming project.
 
-Video Demonstration
+**Video Demonstration**
 The video below highlights the appearance and features of the Jammming website.
 
-Features
+**Features**
 Below is a list of the website's features:
 
-Spotify Login — the first time a user searches for a song, album, or artist, Spotify will ask them to log in or set up a new account. You will need to follow the steps in the Spotify Developer Guide to register your application.
+**Spotify Login** — the first time a user searches for a song, album, or artist, Spotify will ask them to log in or set up a new account. You will need to follow the steps in the Spotify Developer Guide to register your application.
 Search by Song, Album, or Artist — a user can type the name of a song, artist, or album into the search bar and click the SEARCH button. The app will request song data about the user's input from the Spotify library (find Spotify endpoints here).
+
 Populate Results List — Jammming displays the list of returned tracks from the user's query.
 Add Song to a Custom Playlist — users can add a track to their playlist by selecting a + sign on the right side of the track's display container.
 Remove Song from Custom Playlist — users can remove a track from their playlist by selecting a - sign on the right side of the track's display container.
 Change Playlist Title — users can change the title of their custom playlist.
 Save Playlist to Account — users can save their custom playlist by clicking a button called SAVE TO SPOTIFY.
-Resources
+
+**Resources**
 Because we want you to focus on building the React infrastructure, we have provided links to the HTML/CSS and visual assets below. Notice, we did not break the HTML and CSS into their components. To complete the project you will need to split the HTML/CSS into their components.
 
 index.html — all of the HTML for a static version of the website.
@@ -32,24 +35,23 @@ image assets — all of the image assets used in the website.
 A final note
 Whether you're up for the challenge or not, we recommend you consider the following questions before you start coding.
 
-What components does the application need?
-How will the application handle state?
-What methods does the application need?
-How does the application hook up to the Spotify API?
-How does the application save a playlist to a user's profile? As you complete the steps, you can compare the structure you devised to the one we use recommend in the project steps.
+* What components does the application need?
+* How will the application handle state?
+* What methods does the application need?
+* How does the application hook up to the Spotify API?
+* How does the application save a playlist to a user's profile? As you complete the steps, you can compare the structure you devised to the one we use recommend in the project steps.
 This is a large project. Take your time and review the earlier lessons if you run into problems. Good luck!
 
 ------------------------------------------------------------------
 https://developer.spotify.com/dashboard/applications/77922840042e493b9b5b6d9b1495ddfd
 Client ID 77922840042e493b9b5b6d9b1495ddfd
-Client Secret 375a8c9a1d594ce69703697504693296
 
 ------------------------------------------------------------------
-JAMMMING
-Jammming
+**JAMMMING**
+
 In this project, you will build a React web application called Jammming. You will use your knowledge of React components, passing state, and requests with the Spotify API to build a website that allows users to search the Spotify library, create a custom playlist, then save it to their Spotify account.
 
-We've broken the Jammming project into 13 sections, called assessments. Each assessment contains a descriptive header with an introductory step, followed by a set of steps that guide you to the outcome. The first step of each assessment will explain the assessment's goal and provide a brief overview of how we'll accomplish it. Before you start the second step, try to plan how you would complete the assessment. As you finish the rest of the steps, reflect on how your solution compares to ours.
+We've broken the Jammming project into **13 sections**, called **assessments**. Each assessment contains a descriptive header with an introductory step, followed by a set of steps that guide you to the outcome. The first step of each assessment will explain the assessment's goal and provide a brief overview of how we'll accomplish it. Before you start the second step, try to plan how you would complete the assessment. As you finish the rest of the steps, reflect on how your solution compares to ours.
 
 Although the project may seem daunting, we'll be with you every step of the way. Whether you're completing assessments without the additional steps or banging your head against the wall trying to understand a hint, always use best practices and reflect on your growth.
 
@@ -57,7 +59,7 @@ Good luck!
 https://fonts.googleapis.com/css?family=Poppins:600
 https://fonts.googleapis.com/css?family=Work+Sans:300,500
 ------------------------------------------------------------------
-Create a React Application
+**Create a React Application**
 
 1.By the end of this assessment, you will be ready to start building your website. This section walks you through the process of setting up the directory structure and adding CSS presets.
 
@@ -68,7 +70,6 @@ Updated favicon
 
 2.Create a new React application in a directory called Jammming.
 
-
 3.In index.html, update the <title> value to Jammming.
 
 4.Remove App.test.js and logo.svg from the src/ folder, as you will not use them in this project.
@@ -77,14 +78,13 @@ Updated favicon
 https://s3.amazonaws.com/codecademy-content/programs/react/jammming/static-html-css/reset.txt
 
 6.Link to the following Google fonts in index.html:
-
 Poppins
 Work Sans
 
 7.Update favicon.ico with this image.
 
 ------------------------------------------------------------------
-Create Static Components
+**Create Static Components**
 
 8.In this assessment, you will create a JavaScript file and a CSS file for each of six components in the Jammming app. In the steps below, we will link to the raw HTML and CSS to help you write the JSX for each component.
 
@@ -92,78 +92,62 @@ In the HTML, we use comments to indicate where the JSX for one component renders
 
 The HTML and CSS for each of the six components are listed below:
 
-App — HTML and CSS
-SearchBar — HTML and CSS
-SearchResults — HTML and CSS
-Playlist — HTML and CSS
-TrackList — HTML and CSS
-Track — HTML and CSS
+* App — HTML and CSS
+* SearchBar — HTML and CSS
+* SearchResults — HTML and CSS
+* Playlist — HTML and CSS
+* TrackList — HTML and CSS
+* Track — HTML and CSS
 
 9.Create a src/Components directory to hold the components.
 
 10.Create a directory called App/ in the Components/ directory.
-
 Add App.js and App.css to the App/ folder and update the path in index.js accordingly.
-
 Additionally add this background image to the directory as well — it is used by the CSS file.
 
 11.Inside of the App.js .render() method, add a return statement with JSX that renders this HTML .
-
 Follow the guidelines below when you write the HTML (linked above) as JSX:
-
 Change all class attributes to className.
 Do not change the class values, as we will use them in a later step to add style.
 
 12.Use the comments in the HTML document from the last step to determine the components you need to import into App.js.
-
-Note, you will create a folder for each component. The JavaScript file and CSS files for each component will live in the component's folder. The folder, JavaScript file, and CSS file will all have the same name.
+Note, you will **create a folder for each component**. The JavaScript file and CSS files for each component will live in the component's folder. The folder, JavaScript file, and CSS file will all have the same name.
 
 
 13.Add this CSS to the App.css file.
 Import App.css into App.js.
 
 14.Create a SearchBar/ directory in the Components/ directory.
-
 Inside of SearchBar/, add SearchBar.js and SearchBar.css.
 
 15.Inside of SearchBar.js create a component called SearchBar with a .render() method that returns this HTML.
-
 Follow the guidelines below when you write the HTML (linked above) as JSX:
-
 Change all class attributes to className.
 Do not change the class values, as we will use them in a later step to add style.
 Use the comments in the HTML document to determine if you need to import any components.
-
-Export the SearchBar component.
-
+Export the **SearchBar **component.
 
 16.Add this CSS to the SearchBar.css file.
 Import SearchBar.css into SearchBar.js.
 
 17.Create a SearchResults/ directory in the Components/ directory.
-
 Inside of SearchResults/, add SearchResults.js and SearchResults.css.
 
 18.Inside of SearchResults.js create a component called SearchResults with a .render() method that returns this HTML.
-
 Follow the guidelines below when you write the HTML (linked above) as JSX:
 
 Change all class attributes to className.
 Do not change the class values, as we will use them in a later step to add style.
 Use the comments in the HTML document to determine if you need to import any components.
-
-Export the SearchResults component.
-
+Export the **SearchResults **component.
 
 19.Add this CSS to the SearchResults.css file.
 Import SearchResults.css into SearchResults.js.
 
 20.Create a Playlist/ directory in the Components/ directory.
-
 Inside of Playlist/, add Playlist.js and Playlist.css.
 
 21.Inside of Playlist.js create a component called Playlist with a .render() method that returns this HTML.
-
 Follow the guidelines below when you write the HTML (linked above) as JSX:
 
 Change all class attributes to className.
@@ -171,39 +155,32 @@ Do not change the class values, as we will use them in a later step to add style
 Change the value property to defaultValue and set it equal to {'New Playlist'}
 If you want, comment out <TrackList /> since it doesn’t work without any props.
 Use the comments in the HTML document to determine if you need to import any components.
-
-Export the Playlist component.
+Export the **Playlist **component.
 
 
 22.Add this CSS to the Playlist.css file.
-
 Import Playlist.css into Playlist.js.
 
 23.Create a TrackList/ directory in the Components/ directory.
-
 Inside of TrackList/, add TrackList.js and TrackList.css.
 
 24.Inside of TrackList.js create a component called TrackList with a .render() method that returns this HTML.
-
 Follow the guidelines below when you write the HTML (linked above) as JSX:
 
 Change all class attributes to className.
 Do not modify the class values, as we will use them in a later step to add style.
 For now, you will hard code three tracks. In a later assessment, we will replace the hard-coded values with tracks from Spotify.
 Use the comments in the HTML document to determine if you need to import any components.
-
-Export the TrackList component.
+Export the **TrackList **component.
 
 
 25.Add this CSS to the TrackList.css file.
 Import TrackList.css into TrackList.js.
 
 26.Create a Track/ directory in the Components/ directory.
-
 Inside of Track/, add Track.js and Track.css.
 
 27.Inside of Track.js create a component called Track with a .render() method that returns this HTML.
-
 Follow the guidelines below when you write the HTML (linked above) as JSX:
 
 Change all class attributes to className.
@@ -211,15 +188,13 @@ Change all class attributes to className.
 Do not change the class values, as we will use them in a later step to add style.
 Create a method called renderAction that displays a - anchor tag if the isRemoval property is true, and a + anchor tag if the isRemoval property is false. Set the class name to Track-action.
 Use the comments in the HTML document to determine if you need to import any components.
-
-Export the Track component.
-
+Export the **Track **component.
 
 28.Add this CSS to the Track.css file.
 Import Track.css into Track.js.
 
 ------------------------------------------------------------------
-Pass Down Search Result and Render Result List
+**Pass Down Search Result and Render Result List**
 
 29.In this assessment, you will pass the state of a search results parameter through a series of components to render an array of tracks.
 
@@ -229,28 +204,19 @@ In a later assessment, you will build a method that sets the state of the search
 
 30.Add a constructor function to the App component, and pull in props from the React.Component class.
 
-
-
 31.Inside of the App component, set a hard-coded initial value for this.state.searchResults.
-
 
 32.Pass the state of the App component's searchResults to the SearchResults component.
 
-
 33.Pass the search results from the SearchResults component to the TrackList component.
 
-
 34.In the TrackList component, use the .map() method to render each track in the tracks property.
-
-Set the key attribute to track.id.
-
-
+Set the **key **attribute to **track.id**.
 
 35.Render the track name, artist, and album.
 
-
 ------------------------------------------------------------------
-Pass down Playlist to TrackList
+**Pass down Playlist to TrackList**
 
 36.In this assessment, you will pass the state of a user's custom playlist title and tracks from the App component down to components that render them.
 
@@ -260,16 +226,12 @@ In a later assessment, you will write methods that add and remove songs from the
 
 37.Add hard-coded values for playlistName and playlistTracks to state in App.js.
 
-
-
 38.Pass the playlist name and tracks from the App component to the Playlist component.
-
 
 39.Pass the playlist tracks from the Playlist component to the TrackList component.
 
-
 ------------------------------------------------------------------
-Add Tracks to a Playlist
+**Add Tracks to a Playlist**
 
 40.In this assessment, you will implement a process for adding a song from the search results track list to the user's custom playlist.
 
@@ -278,35 +240,29 @@ You will add a method to App.js called addTrack that adds a song to the playlist
 41.In App.js create a method called addTrack with the following functionality:
 
 ------------------------------------------------------------------
-Accepts a track argument
+**Accepts a track argument**
 
 Use the track's id property to check if the current song is in the playlistTracks state.
 If the id is new, add the song to the end of the playlist.
 Set the new state of the playlist
 
 42.Bind the current value of this to .addTrack().
-
-Pass .addTrack() to the SearchResults component as an onAdd attribute.
+Pass **.addTrack()** to the **SearchResults **component as an **onAdd **attribute.
 
 43.Pass onAdd from the SearchResults component to the TrackList component.
+Pass **isRemoval **with a value of false down to **TrackList**.
 
-Pass isRemoval with a value of false down to TrackList.
+44.Pass **onAdd **from the **TrackList** component to the **Track **component.
 
+45.Create an **.addTrack()** method in the Track component. Use it to add **this.props.track** to the playlist.
 
-44.Pass onAdd from the TrackList component to the Track component.
-
-
-45.Create an .addTrack() method in the Track component. Use it to add this.props.track to the playlist.
-
-
-46.Add a constructor to the Track component. Call super(props) in the constructor method.
-
-Bind this.addTrack() to the current value of this in the constructor method.
+46.Add a constructor to the Track component. Call **super(props)** in the constructor method.
+Bind **this.addTrack()** to the current value of this in the constructor method.
 
 47.In the Track.js + element, add an onClick property with the value set to this.addTrack.
 
 ------------------------------------------------------------------
-Remove Tracks from a Playlist
+**Remove Tracks from a Playlist**
 
 48.In this assessment, you will implement a process that removes a song from a user's custom playlist when the user selects the - sign inside of a rendered track.
 
@@ -317,26 +273,21 @@ Remove Tracks from a Playlist
 •Sets the new state of the playlist
 
 50.In the App constructor method, bind the current value of this to .removeTrack().
-
-Pass .removeTrack() to the Playlist component as an onRemove attribute.
+Pass **.removeTrack() **to the **Playlist **component as an **onRemove **attribute.
 
 51.Pass onRemove from the Playlist component to the TrackList component.
-
-Pass isRemoval with a value of true down to TrackList.
-
+Pass **isRemoval **with a value of **true** down to **TrackList**.
 
 52.Pass onRemove and isRemoval from the TrackList component to the Track component.
 
+53.Create a .**removeTrack()** method in the **Track **component. Use it to remove **this.props.track** from the playlist.
 
-53.Create a .removeTrack() method in the Track component. Use it to remove this.props.track from the playlist.
-
-
-54.In Track.js, bind this.removeTrack() to the current value of this in the constructor method.
+54.In Track.js, bind **this.removeTrack()** to the current value of this in the constructor method.
 
 55.In the Track.js - element, add an onClick property with the value set to the this.removeTrack method.
 
 ------------------------------------------------------------------
-Change the Name of a Playlist
+**Change the Name of a Playlist**
 
 56.In this assessment, you will implement code that allows a learner to change the name of their playlist, and save the updated value to the App component's state.
 
@@ -346,24 +297,20 @@ Change the Name of a Playlist
 •Sets the state of the playlist name to the input argument
 
 58.In the App constructor method, bind this to .updatePlaylistName().
+Pass **updatePlaylistName **to the Playlist component as an attribute named **onNameChange**.
 
-Pass updatePlaylistName to the Playlist component as an attribute named onNameChange.
-
-59.In the Playlist component, create a method called handleNameChange.
-
+59.In the Playlist component, create a method called **handleNameChange**.
 The method should accept an event that is triggered by an onChange attribute in the Playlist component's <input> element.
-
 Inside the method, call .onNameChange() with the event target's value (from the <input> element).
 
 60.Add a constructor to the Playlist component. Call super(props) in the constructor method.
-
-Bind the current value of this to .handleNameChange().
+Bind the current value of this to **.handleNameChange()**.
 
 61.In the Playlist render method, pass .handleNameChange() to an onChange property.
 
 
 ------------------------------------------------------------------
-Create a Method that Saves the Playlist to a User's Account
+**Create a Method that Saves the Playlist to a User's Account**
 
 62.In this assessment, you will create a method that will save a user's playlist to their Spotify account and resets the state of the playlist name and tracks array.
 
@@ -376,159 +323,142 @@ In a later assessment, you will pass the playlist name and the array of uris to 
 Generates an array of uri values called trackURIs from the playlistTracks property.
 In a later step, you will pass the trackURIs array and playlistName to a method that will save the user's playlist to their account.
 
-64.Bind the current value of this to .savePlaylist().
+64.Bind the current value of this to **.savePlaylist()**.
+
 
 ------------------------------------------------------------------
-Pass savePlaylist to the Playlist component as an attribute called onSave.
+**Pass savePlaylist to the Playlist component as an attribute called onSave.**
 
 65.In the Playlist.js SAVE TO SPOTIFY element, add an onClick property with the value set to this.props.onSave.
 
 ------------------------------------------------------------------
-Hook up Search Bar to Spotify Search
+**Hook up Search Bar to Spotify Search**
 
 66.In this assessment, you will create a method that updates the searchResults parameter in the App component with a user's search results. You will write the logic that allows a user to enter a search parameter, receives a response from the Spotify API, and updates the searchResults state with the results from a Spotify request.
 
 In a later assessment, you will hook the .search() method up to the Spotify API.
 
 67.In App.js create a method called search with the following functionality:
-
 •Accepts a search term
 •Logs the term to the console
 •In a later assessment, we will hook this method up to the Spotify API.
 
 68.In the App constructor method, bind this to .search(). In a later assessment, we will use this in .search().
-
 Pass .search() to the SearchBar component as an onSearch attribute.
 
 69.In SearchBar.js, create a method called search that passes the state of the term to this.props.onSearch.
 
 70.In the SearchBar component, create a contstructor method with a call to super(props).
-
 Inside of the constructor, bind the current value of this to .search().
 
 71.In SearchBar.js create a method called handleTermChange with the following functionality:
+•Accepts an event argument
+•Sets the state of the search bar's term to the event target's value.
 
-Accepts an event argument
-Sets the state of the search bar's term to the event target's value.
-
-72.In the SearchBar.js constructor method, bind the current value of this to this.handleTermChange.
+72.In the **SearchBar.js** constructor method, bind the current value of this to **this.handleTermChange**.
 
 73.In the search bar's <input> element, add an onChange attribute and set it equal to this.handleTermChange.
 
-Obtain a Spotify Access Token
+------------------------------------------------------------------
+**Obtain a Spotify Access Token**
 
 74.In the next few assessments, you will write three methods that accomplish the following:
 
-Get a Spotify user's access token
-Send a search request to the Spotify API
-Save a user's playlist to their Spotify account.
-Before you begin, you will need to create an empty JavaScript module called Spotify located in src/util/Spotify.js.
+•Get a Spotify user's access token
+•Send a search request to the Spotify API
+•Save a user's playlist to their Spotify account.
+•Before you begin, you will need to create an empty JavaScript module called Spotify located in src/util/Spotify.js.
 
 In this assessment, you will register a Spotify application and create a method called getAccessToken in the Spotify module. The method will get a user's access token so that they can make requests to the Spotify API.
 
 Use the Spotify Applications Registration Flow and Spotify Authentication guide to help you write the method.
 
-75.Create a src/util directory and add a file called Spotify.js
+75.Create a src/util directory and add a file called **Spotify.js**
 
 76.In Spotify.js create a Spotify module as an empty object.
-
-At the bottom of Spotify.js export Spotify.
+At the bottom of Spotify.js **export Spotify**.
 
 77.Above the empty object, declare an empty variable that will hold the user's access token.
 
 78.Inside the Spotify module, create a method called getAccessToken.
-
 Check if the user's access token is already set. If it is, return the value saved to access token.
 
 79.If the access token is not already set, check the URL to see if it has just been obtained.
-
-You will be using the Implicit Grant Flow to setup a user's account and make requests. The implicit grant flow returns a user's access token in the URL.
+You will be using the **Implicit Grant Flow** to setup a user's account and make requests. The implicit grant flow returns a user's access token in the URL.
 
 Use the guide to determine how to parse the URL and set values for your access token and expiration time.
 
 Look at the hint if you help parsing the URL.
 
-
-
-
-
 80.If the access token and expiration time are in the URL, implement the following steps:
 
-Set the access token value
-Set a variable for expiration time
-Set the access token to expire at the value for expiration time
-Clear the parameters from the URL, so the app doesn't try grabbing the access token after it has expired
+•Set the access token value
+•Set a variable for expiration time
+•Set the access token to expire at the value for expiration time
+•Clear the parameters from the URL, so the app doesn't try grabbing the access token after it has expired
+
 The hint below contains the code that wipes the access token and URL parameters.
 
 
 81.The third condition is that the access token variable is empty and is not in the URL.
-
 Before you write this conditional code block, you need to register your application using the Spotify application registration flow.
 
 Give your application a relevant name and description. Also, add the following Redirect URI:
-
 http://localhost:3000/
 
 82.At the top of Spotify.js create constant variables for your application's client ID and redirect URI.
-
-Set the client ID variable to the value provided on your application page.
-
-Set the redirect URI to "http://localhost:3000/".
+Set the **client ID** variable to the value provided on your application page.
+Set the **redirect URI** to "http://localhost:3000/".
 
 83.Back in your conditional statement, redirect users to the following URL:
 
 https://accounts.spotify.com/authorize?client_id=CLIENT_ID&response_type=token&scope=playlist-modify-public&redirect_uri=REDIRECT_URI
+
 Interpolate your client ID and redirect URI variables In place of CLIENT_ID and REDIRECT_URI.
 
 
-
 ------------------------------------------------------------------
-Implement Spotify Search Request
+**Implement Spotify Search Request**
 
 84.In this assessment, you will create a method in Spotify.js that accepts a search term input, passes the search term value to a Spotify request, then returns the response as a list of tracks in JSON format.
 
 You will need the user's access token to make requests to the Spotify API. You will use the request parameters in step four of the implicit grant flow to make requests. In the following steps, we will use fetch() to make our requests, but any method will work.
 
-You should use the /v1/search?type=TRACK endpoint when making your request. Use the Spofity Web API Endpoint Reference to help format your request.
+You should use the **/v1/search?type=TRACK** endpoint when making your request. Use the Spofity Web API Endpoint Reference to help format your request.
 
 85.In the Spotify object, add a method called search that accepts a parameter for the user's search term.
-
-.search() returns a promise that will eventually resolve to the list of tracks from the search.
+**.search() **returns a promise that will eventually resolve to the list of tracks from the search.
 
 86.Inside .search(), start the promise chain by returning a GET request (using fetch()) to the following Spotify endpoint:
-
-https://api.spotify.com/v1/search?type=track&q=TERM
+**https://api.spotify.com/v1/search?type=track&q=TERM**
 Replace the value of TERM with the value saved to the search term argument.
-
 Add an Authorization header to the request containing the access token.
 
 
-
 87.Convert the returned response to JSON.
-
 Then, map the converted JSON to an array of tracks. If the JSON does not contain any tracks, return an empty array.
-
 The mapped array should contain a list of track objects with the following properties:
 
-ID — returned as track.id
-Name — returned as track.name
-Artist — returned as track.artists[0].name
-Album — returned as track.album.name
-URI — returned as track.uri
+**ID** — returned as track.id
+**Name** — returned as track.name
+**Artist** — returned as track.artists[0].name
+**Album** — returned as track.album.name
+**URI** — returned as track.uri
 
 88.In App.js, import Spotify and update the .search() method with the Spotify.search() method.
-
 Update the state of searchResults with the value resolved from Spotify.search()'s promise.
 
-Save a User's Playlist
+
+------------------------------------------------------------------
+**Save a User's Playlist**
 
 89.In this assessment, you will create a method called savePlaylist that writes the learner's custom playlist in Jammming to their Spotify account.
 
 The .savePlaylist() method accepts a playlist name and an array of track URIs. It makes the following three requests to the Spotify API:
 
-GET current user's ID
-POST a new playlist with the input name to the current user's Spotify account. Receive the playlist ID back from the request.
-POST the track URIs to the newly-created playlist, referencing the current user's account (ID) and the new playlist (ID)
+•GET current user's ID
+•POST a new playlist with the input name to the current user's Spotify account. Receive the playlist ID back from the request.
+•POST the track URIs to the newly-created playlist, referencing the current user's account (ID) and the new playlist (ID)
 You will update the .savePlaylist() method in App.js to use the new Spotify.savePlaylist() method.
 
 90.Create a method in Spotify.js that accepts two arguments. The first argument is the name of the playlist. The second is an array of track URIs.
@@ -537,65 +467,53 @@ Inside the function, check if there are values saved to the method's two argumen
 
 91.Create three default variables:
 
-An access token variable, set to the current user's access token
-A headers variable, set to an object with an Authorization parameter containing the user's access token in the implicit grant flow request format
-An empty variable for the user's ID
+•An access token variable, set to the current user's access token
+•A headers variable, set to an object with an Authorization parameter containing the user's access token in the implicit grant flow request format
+•An empty variable for the user's ID
 
 92.Make a request that returns the user's Spotify username.
-
 Convert the response to JSON and save the response id parameter to the user's ID variable.
-
 
 
 93.Use the returned user ID to make a POST request that creates a new playlist in the user's account and returns a playlist ID.
 
 Use the Spotify playlist endpoints to find a request that creates a new playlist.
-
 Set the playlist name to the value passed into the method.
-
 Convert the response to JSON and save the response id parameter to a variable called playlistID.
-
 
 
 94.Use the returned user ID to make a POST request that creates a new playlist in the user's account and returns a playlist ID.
 
 Use the Spotify playlist endpoints to find a request that adds tracks to a playlist.
-
 Set the URIs parameter to an array of track URIs passed into the method.
-
 Convert the response to JSON and save the response id parameter to a variable called playlistID.
 
 
-
 95.In App.js update the .savePlaylist() method to call Spotify.savePlaylist().
-
 After you call Spotify.savePlaylist(), reset the state of playlistName to 'New Playlist' and playlistTracks to an empty array.
 
-
 ------------------------------------------------------------------
-Deploy (Optional)
+**Deploy (Optional)**
 
 96.In this assessment, you will use surge to deploy your Jammming project.
-
 You will start by installing surge globally.
-
-In your console, run npm install --global surge.
+In your console, run **npm install --global surge**.
 
 97.Before you deploy, you need to think of a domain name with the following format:
 
-SOME_NAME.surge.sh
+SOME_NAME.surge.sh (mine is **fendavo.surge.sh**)
 SOME_NAME can be replaced with anything you like.
 
 Next, you need to replace or add this URI to two locations in your project.
 
-In *Spotify.js, set redirectUri to your new domain
+In *Spotify.js, set redirectUri to your new domain (i.e. fendavo.surge.sh)
 In your Spotify application, add your new domain as a redirect URI
 
-98.Back in the command line, from the Jammming project's root directory, run:
-$ npm run build
+98.Back in the command line, from the **Jammming project's root directory**, run:
+**$ npm run build**
 
-99. cd into the build directory and run the command
-$ surge
+99. cd into the **build **directory and run the command
+**$ surge**
 
 Follow the steps on the screen. Change the domain value to your new URI.
 Congrats! You've just deployed a React App that queries the Spotify API!
